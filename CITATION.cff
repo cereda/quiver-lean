@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: >-
+  If you use the formalisation, please cite it as below.  The paper it
+  formalises is a work of its own, and it has a citation of its own.
+title: "Quiver: a Lean 4 formalisation of a term-rewriting language for adaptive automata"
+abstract: >-
+  This package is a Lean 4 formalisation of Quiver, a type-safe term-rewriting
+  language for adaptive automata.  It mechanises the semantics of the
+  language, the results and the traces of the examples, the theorem of
+  type-safety, and the theorem of Turing-completeness in full, both ways.
+type: software
+version: 0.1.0
+date-released: 2026-12-12
+license: GPL-3.0-or-later
+repository-code: "https://github.com/cereda/quiver-lean"
+url: "https://github.com/cereda/quiver-lean/releases/tag/v0.1.0"
+keywords:
+  - adaptive automata
+  - term rewriting
+  - programming language semantics
+  - rewriting strategies
+  - Lean 4
+  - formalisation
+  - theorem proving
+authors:
+  - family-names: Cereda
+    given-names: Paulo Roberto Massa
+    orcid: "https://orcid.org/0000-0003-0842-656X"
+references:
+  - type: article
+    title: "Quiver: a term-rewriting language for adaptive automata"
+    authors:
+      - family-names: Cereda
+        given-names: Paulo Roberto Massa
+        orcid: "https://orcid.org/0000-0003-0842-656X"
+    doi: "10.5281/zenodo.25138881"
+    url: "https://doi.org/10.5281/zenodo.25138881"
+    year: 2026
+    month: 12
+    publisher:
+      name: Zenodo
